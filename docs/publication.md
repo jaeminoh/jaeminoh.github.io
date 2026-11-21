@@ -4,6 +4,8 @@
 
 ### 2026
 
+**Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, accepted for *Protein Engineering, Design & Selection*. [preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
+
 [Jinsung Lee](https://jinsingsangsung.github.io), **Jaemin Oh**, Namhun Kim, Dongwon Kim, Byung-Jun Yoon, and Suha Kwak+, Structured State-Space Regularization for Generation-Friendly Image Tokenization, accepted for *NeurIPS 2026*. [preprint](https://arxiv.org/abs/2604.11089)
 
 Dong-Chan Lee, Myeong-Su Lee, Youngjoon Hong, **Jaemin Oh**, KangWook Lee, and Sooncheol Park, Physics-Informed Neural Networks for the Fully Coupled Electrochemical-Thermal Pseudo-2D Model of Lithium-Ion Batteries, *Journal of Energy Storage*. [paper](https://www.sciencedirect.com/science/article/pii/S2352152X26036583)
@@ -15,8 +17,6 @@ Dong-Chan Lee, Myeong-Su Lee, Youngjoon Hong, **Jaemin Oh**, KangWook Lee, and S
 Shiqi Zhang, Wuwei Wu, **Jaemin Oh**, Jie Chen, and Xiaoning Qian+, Perron--Frobenius Operator Matching for Generative Modeling, accepted for *IFAC World Congress*. [preprint](https://arxiv.org/abs/2606.17465)
 
 Raj S Roy, **Jaemin Oh**, ANM Nafiz Abeer, Maria I Giraldo, Tesuro Ikegami, Scott C Weaver, Nikolaos Vasilakis, Byung-Jun Yoon, and Xiaoning Qian+, An integrated computational antigen discovery pipeline with hierarchical filtering for emerging viral variants, *NAR Molecular Medicine*. [paper](https://academic.oup.com/narmolmed/article/3/2/ugag024/8675232)
-
-**Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, submitted. [preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
 
 ### 2025
 

@@ -14,14 +14,17 @@ Photo credit: [Byung-Jun Yoon](https://biomlsp.com)
 
 **Experience**
 
-- (Jan. 2026 -- current) Postdoctoral research associate, division of applied mathematics, Brown University. mentor: Professor [George Em Karniadakis](https://scholar.google.com/citations?user=yZ0-ywkAAAAJ&hl=en&oi=ao)
-- (Jan. 2025 - Jan. 2026) Postdoctoral researcher, department of electrical and computer engineering, Texas A&M University. mentor: Professor [Byung-Jun Yoon](https://scholar.google.com/citations?user=KxPLjXkAAAAJ&hl=en&oi=ao)
+- Postdoctoral research associate, division of applied mathematics, Brown University, 01/15/2026--current.
+    - Mentor: Professor [George Em Karniadakis](https://scholar.google.com/citations?user=yZ0-ywkAAAAJ&hl=en&oi=ao)
+- Postdoctoral researcher, department of electrical and computer engineering, Texas A&M University, 01/01/2025--01/14/2026.
+    - Mentor: Professor [Byung-Jun Yoon](https://scholar.google.com/citations?user=KxPLjXkAAAAJ&hl=en&oi=ao)
 
 **Education**
 
-- Ph.D. Aug. 2020 - Feb. 2025, department of mathematical sciences, Korea advanced institute of science and technology (KAIST), Daejeon, South Korea. advisor: Professor [Youngjoon Hong](https://scholar.google.com/citations?user=vsmezwMAAAAJ&hl=en)
-- B.S. Mar. 2015 - Aug. 2020, department of mathematics, Korea University, Seoul, South Korea
-    - Military Service, Feb. 2017 - Feb. 2019 @ Korea Air Force, Weather Wing.
+- Ph.D., department of mathematical sciences, Korea advanced institute of science and technology (KAIST), 08/2020--02/2025.
+    - Advisor: Professor [Youngjoon Hong](https://scholar.google.com/citations?user=vsmezwMAAAAJ&hl=en)
+- B.S., department of mathematics, Korea University, 03/2015--08/2020.
+    - Military Service @ Korea Air Force, Weather Wing, 02/13/2017--02/02/2019
 
 **Contact**
 
@@ -31,4 +34,4 @@ last_name = oh
 print(f"email: {first_name}_{last_name}🐌brown.edu")
 ```
 
-Please feel free to reach out to me for anything you need!
+Please feel free to reach out to me!
