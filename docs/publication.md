@@ -4,6 +4,8 @@
 
 ### 2026
 
+**Jaemin Oh**, Jerome Darbon, and George Em Karniadakis, Do DeepONet Trunk-Basis Preconditioners Need Training? [preprint](https://arxiv.org/abs/2611.27582) 
+
 **Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, accepted for *Protein Engineering, Design & Selection*. [preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
 
 [Jinsung Lee](https://jinsingsangsung.github.io), **Jaemin Oh**, Namhun Kim, Dongwon Kim, Byung-Jun Yoon, and Suha Kwak+, Structured State-Space Regularization for Generation-Friendly Image Tokenization, accepted for *NeurIPS 2026*. [preprint](https://arxiv.org/abs/2604.11089)
