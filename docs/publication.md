@@ -4,6 +4,8 @@
 
 ### 2026
 
+**Jaemin Oh**+, On the Effects of Neural Field Reparameterization for 4DVAR, *SIAM Journal on Scientific Computing*. [paper](https://epubs.siam.org/doi/abs/10.1137/26M1842051?journalCode=sjoce3)/[preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
+
 **Jaemin Oh**, Jerome Darbon, and George Em Karniadakis, Do DeepONet Trunk-Basis Preconditioners Need Training? [preprint](https://arxiv.org/abs/2611.27582) 
 
 **Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, accepted for *Protein Engineering, Design & Selection*. [preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
@@ -13,8 +15,6 @@
 Dong-Chan Lee, Myeong-Su Lee, Youngjoon Hong, **Jaemin Oh**, KangWook Lee, and Sooncheol Park, Physics-Informed Neural Networks for the Fully Coupled Electrochemical-Thermal Pseudo-2D Model of Lithium-Ion Batteries, *Journal of Energy Storage*. [paper](https://www.sciencedirect.com/science/article/pii/S2352152X26036583)
 
 **Jaemin Oh**, Youngkyu Lee, Jerome Darbon, and George Em Karniadakis, Spectrally Safe Neural Operator Warm-Starts for Large-Scale Newton Solvers, submitted. [preprint](https://arxiv.org/abs/2606.21828)
-
-**Jaemin Oh**+, On the Effects of Neural Field Reparameterization for 4DVAR, accepted for *SIAM Journal on Scientific Computing*. [preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
 
 Shiqi Zhang, Wuwei Wu, **Jaemin Oh**, Jie Chen, and Xiaoning Qian+, Perron--Frobenius Operator Matching for Generative Modeling, accepted for *IFAC World Congress*. [preprint](https://arxiv.org/abs/2606.17465)
 
