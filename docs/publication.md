@@ -2,9 +2,13 @@
 
 ^: equal contribution, +: correspondence.
 
+### 2027
+Daehyeop Kim, Seongjae Lim, **Jaemin Oh**, and Youngjoon Hong, KF-SPINN: Separable Physics-informed Neural Networks for Kinetic-Fluid regimes, accepted for *Internation Conference on Learning Representations*. [paper](https://openreview.net/forum?id=1oYdPNHXF3&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2027%2FConference%2FAuthors%23your-submissions))
+
+
 ### 2026
 
-**Jaemin Oh**+, On the Effects of Neural Field Reparameterization for 4DVAR, *SIAM Journal on Scientific Computing*. [paper](https://epubs.siam.org/doi/abs/10.1137/26M1842051?journalCode=sjoce3)/[preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
+**Jaemin Oh**+, On the Effects of Neural Field Reparameterization for 4DVAR, *SIAM Journal on Scientific Computing*. [paper](https://epubs.siam.org/eprint/I9I59M2X68IEQH9M9GEG/full)/[preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
 
 **Jaemin Oh**, Jerome Darbon, and George Em Karniadakis, Do DeepONet Trunk-Basis Preconditioners Need Training? [preprint](https://arxiv.org/abs/2611.27582) 
 

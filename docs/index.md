@@ -24,7 +24,7 @@ Photo credit: [Byung-Jun Yoon](https://biomlsp.com)
 - Ph.D., department of mathematical sciences, Korea advanced institute of science and technology (KAIST), 08/2020--02/2025.
     - Advisor: Professor [Youngjoon Hong](https://scholar.google.com/citations?user=vsmezwMAAAAJ&hl=en)
 - B.S., department of mathematics, Korea University, 03/2015--08/2020.
-    - Military Service @ Korea Air Force, Weather Wing, 02/13/2017--02/02/2019
+    - Military Service @ Korea Air Force, Weather Wing, 02/13/2017--02/02/2019.
 
 **Contact**
 
