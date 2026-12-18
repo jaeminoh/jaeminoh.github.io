@@ -8,13 +8,13 @@ Daehyeop Kim, Seongjae Lim, **Jaemin Oh**, and Youngjoon Hong, KF-SPINN: Separab
 
 ### 2026
 
-**Jaemin Oh**+, On the Effects of Neural Field Reparameterization for 4DVAR, *SIAM Journal on Scientific Computing*. [paper](https://epubs.siam.org/eprint/I9I59M2X68IEQH9M9GEG/full)/[preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
+**Jaemin Oh**, On the Effects of Neural Field Reparameterization for 4DVAR, *SIAM Journal on Scientific Computing*. [paper](https://epubs.siam.org/eprint/I9I59M2X68IEQH9M9GEG/full)/[preprint](https://arxiv.org/abs/2509.21751)/[code](https://github.com/jaeminoh/neural-4dvar)
 
 **Jaemin Oh**, Jerome Darbon, and George Em Karniadakis, Do DeepONet Trunk-Basis Preconditioners Need Training? [preprint](https://arxiv.org/abs/2611.27582) 
 
-**Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, accepted for *Protein Engineering, Design & Selection*. [preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
+**Jaemin Oh**, Raj S Roy, Xiaoning Qian, and Byung-Jun Yoon+, Rapid sequence-based screening of structure-disrupting protein mutations, *Protein Engineering, Design & Selection*. [paper](https://academic.oup.com/peds/advance-article/doi/10.1093/protein/gzag037/9212217)/[preprint](https://www.biorxiv.org/content/10.64898/2026.02.24.707693v1.abstract)/[code](https://github.com/jaeminoh/spherical)
 
-[Jinsung Lee](https://jinsingsangsung.github.io), **Jaemin Oh**, Namhun Kim, Dongwon Kim, Byung-Jun Yoon, and Suha Kwak+, Structured State-Space Regularization for Generation-Friendly Image Tokenization, accepted for *NeurIPS 2026*. [preprint](https://arxiv.org/abs/2604.11089)
+[Jinsung Lee](https://jinsingsangsung.github.io), **Jaemin Oh**, Namhun Kim, Dongwon Kim, Byung-Jun Yoon, and Suha Kwak+, Structured State-Space Regularization for Generation-Friendly Image Tokenization, *NeurIPS 2026*. [paper](https://openreview.net/forum?id=ZD298GwlMx#discussion)/[preprint](https://arxiv.org/abs/2604.11089)/[blog post](https://jinsingsangsung.github.io/posts/structured-state-space-regularization-for-generation-friendly-image-tokenization/)
 
 Dong-Chan Lee, Myeong-Su Lee, Youngjoon Hong, **Jaemin Oh**, KangWook Lee, and Sooncheol Park, Physics-Informed Neural Networks for the Fully Coupled Electrochemical-Thermal Pseudo-2D Model of Lithium-Ion Batteries, *Journal of Energy Storage*. [paper](https://www.sciencedirect.com/science/article/pii/S2352152X26036583)
 
